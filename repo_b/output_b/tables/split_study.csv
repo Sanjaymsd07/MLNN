@@ -1,0 +1,7 @@
+,mean,mean,mean,mean,mean,mean,std,std,std,std,std,std
+,f1,f1,recall,recall,roc_auc,roc_auc,f1,f1,recall,recall,roc_auc,roc_auc
+model,Random Forest,XGBoost,Random Forest,XGBoost,Random Forest,XGBoost,Random Forest,XGBoost,Random Forest,XGBoost,Random Forest,XGBoost
+split,,,,,,,,,,,,
+70/30,0.604,0.611,0.551,0.615,0.815,0.791,0.035,0.04,0.05,0.062,0.027,0.029
+75/25,0.599,0.621,0.539,0.624,0.81,0.794,0.05,0.036,0.059,0.067,0.032,0.028
+90/10,0.56,0.606,0.485,0.6,0.815,0.795,0.082,0.075,0.112,0.126,0.038,0.043

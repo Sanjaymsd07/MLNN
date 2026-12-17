@@ -1,0 +1,9 @@
+column,blank_cells,text_cells_recovered,placeholders_to_NaN,out_of_range_to_NaN,missing_after_cleaning
+preg,0,43,25,0,25
+glucose,15,66,19,5,39
+bp,17,67,4,42,63
+skin,0,0,0,230,227
+insulin,47,16,0,369,410
+bmi,0,85,21,10,30
+dpf,0,119,0,0,0
+age,0,0,0,2,2

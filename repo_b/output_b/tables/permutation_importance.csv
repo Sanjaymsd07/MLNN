@@ -1,0 +1,9 @@
+,Random Forest,XGBoost
+Diastolic BP (mmHg),0.0005,-0.0005
+Pedigree function,0.0004,0.0
+Skin fold (mm),0.0039,0.0051
+Insulin (µU/ml),0.0054,0.0059
+Pregnancies,0.0018,0.0063
+Age (years),0.0367,0.0308
+BMI (kg/m²),0.0531,0.0624
+Glucose (mg/dL),0.1457,0.1636
